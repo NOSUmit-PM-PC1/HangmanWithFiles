@@ -39,12 +39,12 @@
             this.выбратьТемуToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuIGetTheme = new System.Windows.Forms.ToolStripMenuItem();
             this.случайнаяТемаToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.результатыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.ToolStripMenuItemShowScoring = new System.Windows.Forms.ToolStripMenuItem();
             this.справкаToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.справкаToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItemAbout = new System.Windows.Forms.ToolStripMenuItem();
             this.openFileDialogTheme = new System.Windows.Forms.OpenFileDialog();
-            this.результатыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.посмотретьВсеРезультатыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxgallows)).BeginInit();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
@@ -131,15 +131,30 @@
             // toolStripMenuIGetTheme
             // 
             this.toolStripMenuIGetTheme.Name = "toolStripMenuIGetTheme";
-            this.toolStripMenuIGetTheme.Size = new System.Drawing.Size(180, 22);
+            this.toolStripMenuIGetTheme.Size = new System.Drawing.Size(163, 22);
             this.toolStripMenuIGetTheme.Text = "Выбрать тему";
             this.toolStripMenuIGetTheme.Click += new System.EventHandler(this.toolStripMenuIGetTheme_Click);
             // 
             // случайнаяТемаToolStripMenuItem
             // 
             this.случайнаяТемаToolStripMenuItem.Name = "случайнаяТемаToolStripMenuItem";
-            this.случайнаяТемаToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.случайнаяТемаToolStripMenuItem.Size = new System.Drawing.Size(163, 22);
             this.случайнаяТемаToolStripMenuItem.Text = "Случайная тема";
+            // 
+            // результатыToolStripMenuItem
+            // 
+            this.результатыToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ToolStripMenuItemShowScoring});
+            this.результатыToolStripMenuItem.Name = "результатыToolStripMenuItem";
+            this.результатыToolStripMenuItem.Size = new System.Drawing.Size(81, 20);
+            this.результатыToolStripMenuItem.Text = "Результаты";
+            // 
+            // ToolStripMenuItemShowScoring
+            // 
+            this.ToolStripMenuItemShowScoring.Name = "ToolStripMenuItemShowScoring";
+            this.ToolStripMenuItemShowScoring.Size = new System.Drawing.Size(227, 22);
+            this.ToolStripMenuItemShowScoring.Text = "Посмотреть все результаты";
+            this.ToolStripMenuItemShowScoring.Click += new System.EventHandler(this.ToolStripMenuItemShowScoring_Click);
             // 
             // справкаToolStripMenuItem
             // 
@@ -153,33 +168,19 @@
             // справкаToolStripMenuItem1
             // 
             this.справкаToolStripMenuItem1.Name = "справкаToolStripMenuItem1";
-            this.справкаToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.справкаToolStripMenuItem1.Size = new System.Drawing.Size(149, 22);
             this.справкаToolStripMenuItem1.Text = "Справка";
             // 
             // toolStripMenuItemAbout
             // 
             this.toolStripMenuItemAbout.Name = "toolStripMenuItemAbout";
-            this.toolStripMenuItemAbout.Size = new System.Drawing.Size(180, 22);
+            this.toolStripMenuItemAbout.Size = new System.Drawing.Size(149, 22);
             this.toolStripMenuItemAbout.Text = "О программе";
             this.toolStripMenuItemAbout.Click += new System.EventHandler(this.toolStripMenuItemAbout_Click);
             // 
             // openFileDialogTheme
             // 
             this.openFileDialogTheme.FileName = "openFileDialog1";
-            // 
-            // результатыToolStripMenuItem
-            // 
-            this.результатыToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.посмотретьВсеРезультатыToolStripMenuItem});
-            this.результатыToolStripMenuItem.Name = "результатыToolStripMenuItem";
-            this.результатыToolStripMenuItem.Size = new System.Drawing.Size(81, 20);
-            this.результатыToolStripMenuItem.Text = "Результаты";
-            // 
-            // посмотретьВсеРезультатыToolStripMenuItem
-            // 
-            this.посмотретьВсеРезультатыToolStripMenuItem.Name = "посмотретьВсеРезультатыToolStripMenuItem";
-            this.посмотретьВсеРезультатыToolStripMenuItem.Size = new System.Drawing.Size(227, 22);
-            this.посмотретьВсеРезультатыToolStripMenuItem.Text = "Посмотреть все результаты";
             // 
             // FormGame
             // 
@@ -223,7 +224,7 @@
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuItemAbout;
         private System.Windows.Forms.OpenFileDialog openFileDialogTheme;
         private System.Windows.Forms.ToolStripMenuItem результатыToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem посмотретьВсеРезультатыToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItemShowScoring;
     }
 }
 

@@ -58,6 +58,7 @@ namespace Hangman
         {
             words = getWordsFromFile(fileName);
             secretWord = getRandomWord();
+            MessageBox.Show(secretWord);
             templateWord = createTemplate(secretWord);
             labelSecretWord.Text = templateWord;
             this.Text = $"Висилица ({fileName})";
@@ -104,7 +105,9 @@ namespace Hangman
                 labelSecretWord.Text = templateWord;
                 if (templateWord == secretWord)
                 {
-                    MessageBox.Show("Вы выиграли");
+                    FormInputName formResult = new FormInputName();
+                    formResult.correctWord = secretWord;
+                    formResult.ShowDialog();
                 }
             }
         }
@@ -113,25 +116,25 @@ namespace Hangman
         {
             if (openFileDialogTheme.ShowDialog(this) == DialogResult.OK)
             {
-                saveScoring();
                 NewGame(openFileDialogTheme.FileName);
             }
         }
 
-        void saveScoring()
-        {
-            StreamWriter writer = new StreamWriter("saves/scoring.txt", true);
-            writer.WriteLine($"{DateTime.Now.ToString()} {secretWord} {countError}");
-            writer.Close();
-        }
+       
         private void FormGame_FormClosed(object sender, FormClosedEventArgs e)
         {
-            saveScoring();
+            
         }
 
         private void toolStripMenuItemAbout_Click(object sender, EventArgs e)
         {
             FormAbout form = new FormAbout();
+            form.ShowDialog();
+        }
+
+        private void ToolStripMenuItemShowScoring_Click(object sender, EventArgs e)
+        {
+            FormScoring form = new FormScoring();  
             form.ShowDialog();
         }
     }
